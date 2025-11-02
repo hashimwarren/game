@@ -1,0 +1,1 @@
+ flappy bird style game where you can choose a bunny or a kitty as your character. The stack is PixiJS + Matter.js + Vite + Howler.js
